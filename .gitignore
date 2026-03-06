@@ -1,0 +1,12 @@
+# Playwright
+playwright-report/
+test-results/
+blob-report/
+trace/
+
+# Arquivos de cache
+node_modules/
+.cache/
+
+# Arquivos de ambiente
+.env
